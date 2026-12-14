@@ -6,6 +6,26 @@ This example demonstrates how to use the ISM330DHCX part driver with STM32CubeMX
 
 # Update history
 
+<label for="collapse-v-1-1-1" aria-hidden="true">**1.1.1 / 03-November-2026**</label>
+<div>
+
+
+## Main changes
+
+### Patch release
+
+Use the version 1.2.0 of the part pack.
+
+## Known limitations
+
+No limitation raised for this example.
+
+## Dependencies
+
+Configuration and code generation features require STM32CubeMX2 >= 1.2.0.
+
+</div>
+
 <label for="collapse-v-1-1-0" aria-hidden="true">**1.1.0 / 10-July-2026**</label>
 <div>
 
